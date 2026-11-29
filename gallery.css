@@ -377,3 +377,178 @@ body {
 @media(max-width:900px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-item.gallery-featured .gallery-img-wrapper,.gallery-img-wrapper{height:250px}}
 @media(max-width:600px){.gallery-intro{padding:66px 22px 46px}.gallery-stats{gap:17px}.gallery-stats div{gap:7px}.gallery-stats strong{font-size:20px}.gallery-stats span{font-size:10px}.gallery-content{padding:52px 17px 58px}.gallery-toolbar{display:block}.gallery-toolbar>p{margin-top:8px}.filter-buttons{gap:7px}.filter-btn{padding:9px 12px;font-size:11px}.gallery-grid{grid-template-columns:1fr;gap:18px}.gallery-img-wrapper,.gallery-item.gallery-featured .gallery-img-wrapper{height:250px}.gallery-card-copy{padding:17px}.gallery-cta{display:block;padding:42px 22px}.gallery-cta>a{margin-top:22px;white-space:normal}.gallery-view{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.gallery-item,.gallery-img-wrapper img,.gallery-view{transition:none}}
+
+
+/* =========================================================
+   PAN-CIVIL LANDSCAPERS — Gallery footer refresh
+   Scoped to this page so shared contact-page styles stay intact.
+   ========================================================= */
+.contact-footer{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  margin:0;
+  padding:68px clamp(20px,5vw,72px) 0;
+  color:#eaf2e9;
+  background:linear-gradient(135deg,#10291d 0%,#173b2b 52%,#0d2419 100%);
+  border-top:1px solid rgba(196,230,107,.28);
+}
+.contact-footer:before,
+.contact-footer:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  pointer-events:none;
+  border:1px solid rgba(196,230,107,.10);
+  border-radius:50%;
+}
+.contact-footer:before{width:430px;height:430px;right:-160px;top:-245px;box-shadow:0 0 0 42px rgba(196,230,107,.025),0 0 0 84px rgba(196,230,107,.02)}
+.contact-footer:after{width:250px;height:250px;left:-150px;bottom:-155px;box-shadow:0 0 0 32px rgba(196,230,107,.025)}
+.c-footer-container{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(220px,.9fr) minmax(260px,1fr);
+  gap:clamp(28px,4vw,64px);
+  max-width:1280px;
+  margin:0 auto;
+  padding:0 0 52px;
+}
+.c-footer-col{min-width:0}
+.c-footer-col h3{
+  margin:0 0 17px;
+  color:#fff;
+  font-family:'Manrope','Segoe UI',sans-serif;
+  font-size:clamp(19px,2vw,24px);
+  font-weight:850;
+  letter-spacing:.045em;
+  line-height:1.2;
+}
+.c-footer-col h3 .accent-text{display:block;margin-top:5px;color:#c4e66b;font-size:.72em;letter-spacing:.19em}
+.c-footer-col h4{
+  margin:4px 0 20px;
+  color:#c4e66b;
+  font-family:'Manrope','Segoe UI',sans-serif;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+}
+.c-footer-col p{
+  max-width:390px;
+  margin:0;
+  color:rgba(234,242,233,.72);
+  font-size:13px;
+  line-height:1.9;
+}
+.c-social-links{display:flex;align-items:center;gap:10px;margin-top:25px}
+.c-social-links a{
+  display:grid;
+  width:40px;
+  height:40px;
+  place-items:center;
+  border:1px solid rgba(234,242,233,.2);
+  border-radius:50%;
+  background:rgba(255,255,255,.045);
+  color:#eaf2e9;
+  font-size:14px;
+  text-decoration:none;
+  transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease;
+}
+.c-social-links a:hover{transform:translateY(-3px);border-color:#c4e66b;background:#c4e66b;color:#173b2b}
+.c-social-links a:focus-visible,
+.footer-inline-form button:focus-visible,
+.footer-inline-form input:focus-visible{outline:3px solid #c4e66b;outline-offset:3px}
+.instant-channels ul{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+.instant-channels li{
+  display:grid;
+  grid-template-columns:18px minmax(0,1fr);
+  align-items:start;
+  gap:11px;
+  color:rgba(234,242,233,.82);
+  font-size:13px;
+  line-height:1.65;
+  overflow-wrap:anywhere;
+}
+.instant-channels li i{margin-top:4px;color:#c4e66b;font-size:14px;text-align:center}
+.newsletter-box>p{margin-bottom:19px}
+.footer-inline-form{
+  display:flex;
+  width:100%;
+  min-height:50px;
+  padding:4px;
+  border:1px solid rgba(234,242,233,.22);
+  border-radius:7px;
+  background:rgba(255,255,255,.075);
+}
+.footer-inline-form input{
+  flex:1;
+  min-width:0;
+  padding:0 12px;
+  border:0;
+  outline:0;
+  background:transparent;
+  color:#fff;
+  font:13px 'Segoe UI',sans-serif;
+}
+.footer-inline-form input::placeholder{color:rgba(234,242,233,.55)}
+.footer-inline-form button{
+  display:grid;
+  width:43px;
+  min-width:43px;
+  place-items:center;
+  border:0;
+  border-radius:5px;
+  background:#c4e66b;
+  color:#173b2b;
+  cursor:pointer;
+  transition:background .2s ease,transform .2s ease;
+}
+.footer-inline-form button:hover{transform:translateY(-1px);background:#d7f18b}
+.c-copyright-strip{
+  position:relative;
+  z-index:1;
+  max-width:1280px;
+  margin:0 auto;
+  padding:19px 0;
+  border-top:1px solid rgba(234,242,233,.15);
+  text-align:center;
+}
+.c-copyright-strip p{
+  margin:0;
+  color:rgba(234,242,233,.68);
+  font-size:11px;
+  letter-spacing:.035em;
+  line-height:1.7;
+}
+.developer-credit{
+  position:relative;
+  z-index:1;
+  padding:0 12px 20px !important;
+  color:rgba(234,242,233,.62) !important;
+  font-size:11px !important;
+  letter-spacing:.025em;
+  opacity:1 !important;
+}
+.developer-credit strong{color:#c4e66b;font-weight:800}
+.developer-credit a{color:#eaf2e9 !important;text-underline-offset:3px}
+.developer-credit a:hover{color:#c4e66b !important}
+@media(max-width:900px){
+  .contact-footer{padding:54px 26px 0}
+  .c-footer-container{grid-template-columns:1fr 1fr;gap:36px 28px}
+  .brand-summary{grid-column:1/-1}
+  .brand-summary p{max-width:560px}
+}
+@media(max-width:560px){
+  .contact-footer{padding:44px 20px 0}
+  .c-footer-container{grid-template-columns:1fr;gap:30px;padding-bottom:36px}
+  .brand-summary{grid-column:auto}
+  .c-footer-col h4{margin-bottom:14px}
+  .c-social-links{margin-top:19px}
+  .c-copyright-strip{padding:17px 4px}
+  .c-copyright-strip p{font-size:10px}
+  .developer-credit{padding-bottom:17px !important;font-size:10px !important}
+}
+@media(prefers-reduced-motion:reduce){
+  .c-social-links a,.footer-inline-form button{transition:none}
+}
