@@ -377,3 +377,26 @@ body {
 @media(max-width:900px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-item.gallery-featured .gallery-img-wrapper,.gallery-img-wrapper{height:250px}}
 @media(max-width:600px){.gallery-intro{padding:66px 22px 46px}.gallery-stats{gap:17px}.gallery-stats div{gap:7px}.gallery-stats strong{font-size:20px}.gallery-stats span{font-size:10px}.gallery-content{padding:52px 17px 58px}.gallery-toolbar{display:block}.gallery-toolbar>p{margin-top:8px}.filter-buttons{gap:7px}.filter-btn{padding:9px 12px;font-size:11px}.gallery-grid{grid-template-columns:1fr;gap:18px}.gallery-img-wrapper,.gallery-item.gallery-featured .gallery-img-wrapper{height:250px}.gallery-card-copy{padding:17px}.gallery-cta{display:block;padding:42px 22px}.gallery-cta>a{margin-top:22px;white-space:normal}.gallery-view{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.gallery-item,.gallery-img-wrapper img,.gallery-view{transition:none}}
+
+
+/* PAN-CIVIL gallery footer — dedicated, responsive styles */
+.contact-footer{display:block;clear:both;width:100%;margin:0;padding:52px clamp(20px,5vw,64px) 0;background:linear-gradient(120deg,#062d1d,#0c3b27 55%,#052719);color:#eaf4eb;font-family:inherit}
+.contact-footer *{box-sizing:border-box}
+.contact-footer .c-footer-container{width:100%;max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr 1.2fr;align-items:start;gap:clamp(24px,4vw,58px);padding:0 0 38px}
+.contact-footer .c-footer-col{min-width:0}
+.contact-footer .brand-summary h3{margin:0 0 13px;color:#fff;font-size:22px;font-weight:800;line-height:1.2}
+.contact-footer .brand-summary .accent-text{color:#a9df65}
+.contact-footer .brand-summary p,.contact-footer .newsletter-box p{max-width:430px;margin:0 0 13px;color:#c5d7c9;font-size:13px;line-height:1.8}
+.contact-footer .c-footer-col h4{margin:2px 0 17px;color:#c2e98d;font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.contact-footer .instant-channels ul{display:grid;gap:13px;margin:0;padding:0;list-style:none}
+.contact-footer .instant-channels li{display:flex;align-items:flex-start;gap:10px;color:#e0ece2;font-size:13px;line-height:1.6}
+.contact-footer .instant-channels a,.contact-footer .newsletter-box a{color:inherit;text-decoration:none}
+.contact-footer .instant-channels a:hover,.contact-footer .newsletter-box a:hover{color:#c2e98d}
+.contact-footer .gallery-contact-link{display:inline-flex;align-items:center;gap:10px;margin:4px 0 13px;padding:12px 16px;border-radius:999px;background:#a9df65;color:#14351f!important;font-size:12px;font-weight:800}
+.contact-footer .c-copyright-strip{width:100%;max-width:1320px;margin:0 auto;padding:17px 0;border-top:1px solid #ffffff35}
+.contact-footer .c-copyright-strip p{margin:0;color:#c2d2c5;font-size:11px;line-height:1.6}
+.contact-footer .developer-credit{max-width:1320px;margin:0 auto;padding:12px 0 17px!important;border-top:1px solid #ffffff20;color:#b7cbbb!important;font-size:11px!important;line-height:1.6;opacity:1!important}
+.contact-footer .developer-credit a{color:#d8efbd!important;text-decoration:none!important}
+.contact-footer .developer-credit a:hover{text-decoration:underline!important}
+@media(max-width:850px){.contact-footer .c-footer-container{grid-template-columns:1fr 1fr;gap:28px}.contact-footer .brand-summary{grid-column:1/-1}}
+@media(max-width:560px){.contact-footer{padding:38px 20px 0}.contact-footer .c-footer-container{grid-template-columns:1fr;gap:25px;padding-bottom:28px}.contact-footer .brand-summary{grid-column:auto}.contact-footer .brand-summary h3{font-size:20px}.contact-footer .c-copyright-strip,.contact-footer .developer-credit{text-align:center}}
