@@ -48,7 +48,7 @@
   <a class="service-card" href="services.html"><img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Residential compound landscape design" loading="lazy"><span><i class="fa-solid fa-leaf"></i> Landscape<br>Design</span></a>
   <a class="service-card" href="services.html"><img src="https://images.unsplash.com/photo-1599685315640-6ec6b6f4c6b4?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Green lawn and garden maintenance" loading="lazy"><span><i class="fa-solid fa-seedling"></i> Lawn<br>Maintenance</span></a>
   <a class="service-card" href="services.html"><img src="https://images.unsplash.com/photo-1598908314732-07113901949e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Outdoor driveway paving and compound landscaping" loading="lazy"><span><i class="fa-solid fa-trowel-bricks"></i> Hardscaping &amp;<br>Paving</span></a>
-  <a class="service-card" href="services.html"><img src="https://images.unsplash.com/photo- sprinklers" alt="Garden irrigation sprinkler watering a lawn" loading="lazy"><span><i class="fa-solid fa-droplet"></i> Irrigation<br>Systems</span></a>
+  <a class="service-card" href="services.html"><img src="https://images.unsplash.com/photo- sprinklers" alt="Healthy garden greenery supported by irrigation" loading="lazy"><span><i class="fa-solid fa-droplet"></i> Irrigation<br>Systems</span></a>
   <a class="service-card" href="services.html"><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Outdoor planting and tropical garden greenery" loading="lazy"><span><i class="fa-solid fa-tree"></i> Tree Planting &amp;<br>Gardening</span></a>
  </div>
 </section>
@@ -70,6 +70,24 @@
 <section class="contact-preview section-wrap" id="contact"><div class="contact-copy"><span class="section-kicker">Get In Touch</span><h2>Let's Create<br>Your Dream Landscape</h2><p>Contact us today for a consultation and quote for your outdoor space.</p><ul><li><i class="fa-solid fa-phone"></i><a href="tel:+256778229330">+256 778 229 330</a></li><li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/256778229330" target="_blank" rel="noopener">Chat with us on WhatsApp</a></li><li><i class="fa-solid fa-location-dot"></i><span>Kampala, Uganda</span></li></ul><a class="button button-green" href="https://wa.me/256778229330" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp <i class="fa-solid fa-arrow-right"></i></a></div><div class="contact-photo"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1100&amp;q=88" alt="Beautiful modern residential compound with tropical landscaping" loading="lazy"></div></section>
 </main>
 <footer class="home-footer"><div class="footer-inner"><a class="brand brand-footer" href="index.html"><img src="pancivil.png" alt="PAN-CIVIL logo"><span><strong>PAN-CIVIL</strong><small>LANDSCAPERS</small></span></a><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="gallery.html">Projects</a><a href="contact.html">Contact</a></nav><div class="footer-social"><a href="https://wa.me/256778229330" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div><div class="footer-bottom">© <span id="current-year"></span> PAN-CIVIL LANDSCAPERS COMPANY LIMITED. All rights reserved. <span>Greener Spaces. A Better Tomorrow. <i class="fa-solid fa-leaf"></i></span></div><p class="developer-credit">Website developed by <strong>Daltondev256</strong> · <a href="mailto:daltondev256@gmail.com">daltondev256@gmail.com</a></p></footer>
-<script src="index.js"></script>
+<script>
+document.getElementById("current-year").textContent = new Date().getFullYear();
+const menuButton = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".nav-menu");
+if (menuButton && navigation) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    menuButton.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    navigation.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation");
+    menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  }));
+}
+</script>
 </body>
 </html>
